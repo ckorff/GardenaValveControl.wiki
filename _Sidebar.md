@@ -1,4 +1,4 @@
 Home
-Signal analysis
+[Signal Analysis](https://github.com/ckorff/GardenaValveControl/wiki/Signal-Analysis)
 Hardware
 Software
