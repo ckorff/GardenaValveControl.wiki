@@ -5,6 +5,7 @@
   * Overview
   * Power supply
   * Output driver
+  * PCB
 * Software
   * Overview
   * config.json
