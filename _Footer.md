@@ -1,1 +1,1 @@
-[Home](https://github.com/ckorff/GardenaValveControl/wiki) / 
+[Home](https://github.com/ckorff/GardenaValveControl/wiki) / [Release Notes](https://github.com/ckorff/GardenaValveControl/wiki/Release-Notes)
