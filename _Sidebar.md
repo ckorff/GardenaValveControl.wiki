@@ -6,3 +6,6 @@
   * Power supply
   * Output driver
 * Software
+  * Overview
+  * config.json
+  * datagram.json
